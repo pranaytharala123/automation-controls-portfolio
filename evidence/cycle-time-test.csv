@@ -1,0 +1,5 @@
+Condition,Cycles,Average cycle time,Notes
+Before tuning,20,60.0 s,Loaded conveyor
+After tuning,20,52.0 s,Same load and sequence
+
+Example calculation only: throughput change is calculated from cycle-time tests under similar conditions.

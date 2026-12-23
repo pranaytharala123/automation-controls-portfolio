@@ -1,0 +1,4 @@
+Axis,Equipment,Drive,Feedback,Home Method,Limit Check
+AX01,Infeed conveyor,Kinetix,Encoder,Home sensor,Soft limits verified
+AX02,Sortation divert,Kinetix,Encoder,Home sensor,Following error tested
+AX03,Transfer lift,Kinetix,Encoder,Home sensor,Loaded/empty cycle tested

@@ -1,0 +1,4 @@
+Loop,Service,Signal,Range,Alarm,Checkout
+TT-101,Reactor temperature,4-20 mA,0-150 C,High / High-high,Simulator at 0/50/100%
+PT-102,Transfer pressure,4-20 mA,0-10 bar,High,Pressure pump comparison
+LT-103,Tank level,4-20 mA,0-100%,High-high,Simulate level and interlock

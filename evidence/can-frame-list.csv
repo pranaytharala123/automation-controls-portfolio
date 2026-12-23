@@ -1,0 +1,4 @@
+CAN ID,Direction,Period,Data,Fault handling
+0x180,TX,100 ms,Controller status and fault code,Timeout if not received
+0x181,RX,100 ms,Start/stop command,Reject invalid command
+0x182,TX,500 ms,Temperature and pressure values,Bad-quality flag on sensor fault

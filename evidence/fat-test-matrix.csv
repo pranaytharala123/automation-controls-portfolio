@@ -1,0 +1,4 @@
+Test,Area,Method,Expected,Result
+FAT-01,DeltaV phase,Run phase with simulated permissives,Hold and restart work,Pass - sample
+FAT-02,PlantPAx equipment,Force interlock,Equipment stops and alarm appears,Pass - sample
+FAT-03,Historian,Change selected tag,Value appears in PI trend,Pass - sample

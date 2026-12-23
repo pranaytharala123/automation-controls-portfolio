@@ -1,0 +1,4 @@
+Alarm,Trigger,Action,Reset
+High-high level,Level above HH limit,Close inlet valve,Manual after level normal
+Conveyor jam,Jam sensor active 3 s,Stop conveyor,Manual reset
+Following error,Axis error above limit,Stop axis and alarm,Manual reset

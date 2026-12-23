@@ -1,0 +1,3 @@
+Safety function,Input,Action,Reset,Test
+E-stop zone 1,E-stop pressed,Stop drives in zone,Manual reset + start,Press E-stop and verify feedback
+Guard door,Door opened,Stop motion,Close door + reset,Open guard during cycle

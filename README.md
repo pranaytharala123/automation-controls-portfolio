@@ -1,45 +1,48 @@
-# THARALA PRANAY
+# Pranay Tharala
 
-## Automation & Controls Engineer | PLC | SCADA | Commissioning
+Automation Engineer working with PLC, DCS and SCADA systems. My experience is in pharmaceutical manufacturing, warehouse automation and embedded controls.
 
-Florida, USA
+Portfolio: https://pranaytharala123.github.io/  
+LinkedIn: https://www.linkedin.com/in/pranaytharala  
+Email: ptharala123@gmail.com
 
-Automation & Controls Engineer with 4+ years of experience across pharmaceutical, warehouse automation, and power systems. Experienced in PLC/SCADA development, FAT/SAT, commissioning, industrial networking, and Python/SQL automation.
+## Work I do
 
-## Projects
+- DeltaV batch control - CMs, EMs/phases, interlocks, permissives, hold/restart
+- Studio 5000 and PlantPAx for packaging and utility equipment
+- TwinCAT machine sequences, GuardLogix safety and Kinetix motion
+- Siemens TIA Portal / WinCC packaged equipment interfaces
+- FactoryTalk and Ignition displays, alarms and trends
+- Kepware / OPC UA tags to AVEVA PI
+- FAT, SAT, I/O checkout, loop checks and alarm testing
+- GMP change control, CSV, 21 CFR Part 11 and IQ/OQ support
+- Embedded C/C++, CAN, Modbus, Python and SQL
 
-### 1. Lupin — Coral Springs (Jul 2025 – Present)
-- Led FAT/SAT for 5 systems
-- 400+ I/O, 60+ control loops, and 150+ alarms
-- ISA-88 batch concepts
-- Allen-Bradley Studio 5000 and FactoryTalk
-- Ignition SCADA
-- DeltaV coordination
-- Achieved a 20% downtime reduction
+## Repositories
 
-### 2. OPEX — Moorestown (Jan 2024 – Jun 2025)
-- Commissioned 4 warehouse automation systems
-- AS/RS and robotic sortation
-- Beckhoff TwinCAT and Siemens PLC platforms
-- EtherCAT motion with 24 axes
-- 800+ I/O
-- WMS/WES integration
-- Achieved a 15% throughput improvement
+- [PLC Structured Text Examples](https://github.com/pranaytharala123/plc-structured-text-examples) - conveyor, servo and batch phase examples with a simulator and tests
+- [Ignition Python Scripting](https://github.com/pranaytharala123/ignition-python-scripting) - alarm count, duration and Pareto calculation
+- [Industrial Automation SQL + Python](https://github.com/pranaytharala123/industrial-automation-sql-python) - alarm event loading and downtime summary report
 
-### 3. Cummins — Chennai (Jun 2022 – Jul 2023)
-- Embedded C/C++ for generator controls
-- CAN communication
-- 50+ software modules
-- Python and SQL automation
-- Saved 10 hours/week through automation
+## Project notes
 
-## Skills
+- [Pharmaceutical automation](docs/pharma-automation.md)
+- [Warehouse automation](docs/warehouse-automation.md)
+- [Embedded controls](docs/embedded-controls.md)
+- [SCADA and historian](docs/scada-historian.md)
 
-### Platforms
-Allen-Bradley Studio 5000, FactoryTalk, Ignition, DeltaV, Beckhoff TwinCAT, Siemens, Structured Text (IEC 61131-3), Python, SQL, C/C++
+## Templates
 
-### Protocols & Systems
-EtherCAT, EtherNet/IP, CAN, Modbus TCP, OPC UA, SCADA, HMI, historian, alarm management, ISA-88, FAT/SAT, commissioning
+- [I/O checkout](templates/io-checkout.csv)
+- [Cause and effect](templates/cause-and-effect.csv)
+- [FAT/SAT punch list](templates/fat-sat-punch-list.csv)
+
+## Experience
+
+**Lupin** - Automation & Controls Engineer, Jul 2025 to Present  
+**OPEX Corporation** - Automation Engineer, Jan 2024 to Jun 2025  
+**Cummins** - Automation & Embedded Controls Engineer, Jun 2022 to Jul 2023
 
 ## Education
-- MS in Information Technology — St. Francis (May 2025)
+
+Master of Science in Information Technology - St. Francis College

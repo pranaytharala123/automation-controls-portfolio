@@ -1,0 +1,3 @@
+Cause,Effect,Delay,Reset,Test Method,Result
+High-high level,Close inlet valve and alarm,0 s,Manual after level normal,Simulate input,
+E-stop pressed,Stop drives and remove motion power,Immediate,Manual reset + start,Press E-stop,

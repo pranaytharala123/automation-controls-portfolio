@@ -1,0 +1,3 @@
+Tag,Description,Signal,Expected,Actual,Result,Initials,Date
+TT-101,Reactor temperature,4-20 mA,Scaled engineering value matches simulator,,,
+XV-101,Transfer valve,24VDC DO,Valve opens and feedback confirms,,,

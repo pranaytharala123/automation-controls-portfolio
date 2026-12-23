@@ -46,3 +46,10 @@ Email: ptharala123@gmail.com
 ## Education
 
 Master of Science in Information Technology - St. Francis College
+## Evidence
+
+- [Evidence notes](evidence/README.md)
+- [Pharma architecture](evidence/pharma-architecture.png)
+- [Warehouse architecture](evidence/warehouse-architecture.png)
+- [FAT test matrix](evidence/fat-test-matrix.csv)
+- [Alarm matrix](evidence/alarm-matrix.csv)
